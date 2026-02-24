@@ -1,0 +1,16 @@
+header,
+navbar {
+  z-index: 9999 !important;
+}
+
+body {
+  touch-action: pan-x pan-y;
+  overflow-x: hidden;
+}
+
+html,
+body {
+  /* -webkit-user-select: none; */
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+}
